@@ -1,0 +1,9 @@
+{
+  "appContainerApps": "ca-",
+  "appManagedEnvironments": "cae-",
+  "cognitiveServicesAccounts": "ai-",
+  "documentDBDatabaseAccounts": "cosmos-",
+  "operationalInsightsWorkspaces": "log-",
+  "searchSearchServices": "search-",
+  "webStaticSites": "swa-"
+}

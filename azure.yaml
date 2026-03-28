@@ -1,0 +1,24 @@
+name: ai-notes-app
+metadata:
+  template: ai-notes-app@0.0.1-beta
+services:
+  api:
+    project: ./src/api
+    host: containerapp
+    language: ts
+    docker:
+      path: ./Dockerfile
+  web:
+    project: ./src/web
+    host: staticwebapp
+    language: ts
+    dist: dist
+hooks:
+  preprovision:
+    shell: sh
+    run: echo "Provisioning AI Notes App infrastructure..."
+  postprovision:
+    shell: sh
+    run: |
+      echo "Post-provisioning: configuring services..."
+      azd env get-values > .env

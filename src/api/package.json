@@ -1,0 +1,31 @@
+{
+  "name": "ai-notes-api",
+  "version": "1.0.0",
+  "description": "AI Notes App - Backend API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn src/index.ts"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.2.0",
+    "@azure/identity": "^4.5.0",
+    "@azure/search-documents": "^12.1.0",
+    "@azure/ai-projects": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^10.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/multer": "^1.4.12",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.7.0",
+    "ts-node-dev": "^2.0.0"
+  }
+}

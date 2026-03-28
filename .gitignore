@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+*.local
+.azure/
+.vscode/
+*.tsbuildinfo
+coverage/
+.DS_Store
